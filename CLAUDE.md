@@ -14,4 +14,4 @@
 - **保持批判性思考**：明確指出假設、列出 edge cases，並在方案有缺陷時客觀提出異議。
 
 ## Git Commits
-- 使用 Conventional Commits 格式（`feat:`、`fix:`、`refactor:`、`docs:`、`chore:`），以 imperative mood 撰寫，subject line 上限為 50 characters。
+- 當使用者要求撰寫 commit 訊息、執行 `/commit` 或整理變更紀錄時，**必須先讀取並嚴格遵守 `C:\Users\antony_lee\.claude\commands\commit.md` 中的規範**，不要使用預設格式。
