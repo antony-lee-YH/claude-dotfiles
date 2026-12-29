@@ -3,6 +3,7 @@
 
 # 2. 只放行需要版控的核心設定
 !.gitignore
+!README.md
 !CLAUDE.md
 !settings.json
 
@@ -13,6 +14,10 @@
 !commands/**
 !agents/
 !agents/**
+!hooks/
+!hooks/**
+!rules/
+!rules/**
 
 # 4. 排除技能資料夾底下的垃圾桶與暫存
 skills/.trash/
