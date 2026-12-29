@@ -1,0 +1,20 @@
+# 1. 預設忽略所有檔案與資料夾
+*
+
+# 2. 只放行需要版控的核心設定
+!.gitignore
+!CLAUDE.md
+!settings.json
+
+# 3. 放行自訂技能與指令資料夾（包含底下的子資料夾與檔案）
+!skills/
+!skills/**
+!commands/
+!commands/**
+!agents/
+!agents/**
+
+# 4. 排除技能資料夾底下的垃圾桶與暫存
+skills/.trash/
+skills/synced/
+**/.trash/
