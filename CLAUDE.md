@@ -15,3 +15,6 @@
 
 ## Git Commits
 - 當使用者要求撰寫 commit 訊息、執行 `/commit` 或整理變更紀錄時，**必須先讀取並嚴格遵守 `C:\Users\antony_lee\.claude\commands\commit.md` 中的規範**，不要使用預設格式。
+
+## Readme Writing
+- 當使用者要求撰寫 Readme.md 檔案、執行 `/readme-writer` 時，**必須先讀取並嚴格遵守 `C:\Users\antony_lee\.claude\commands\readme-writer.md` 中的規範**，不要使用預設格式。
